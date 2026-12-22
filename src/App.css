@@ -1,0 +1,161 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7fa;
+  color: #222;
+}
+
+/* Navbar */
+.navbar {
+  background: #172554;
+  color: white;
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+}
+
+.navbar a:hover {
+  color: #38bdf8;
+}
+
+/* Home */
+.home {
+  min-height: 450px;
+  background: #dbeafe;
+  text-align: center;
+  padding: 130px 20px;
+}
+
+.home h1 {
+  color: #172554;
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.home span {
+  color: #2563eb;
+}
+
+.home h2 {
+  color: #172554;
+  margin-bottom: 15px;
+}
+
+.home p {
+  margin-bottom: 25px;
+}
+
+.btn {
+  background: #2563eb;
+  color: white;
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+/* Sections */
+.section {
+  padding: 65px 10%;
+  text-align: center;
+}
+
+.section h2 {
+  font-size: 30px;
+  color: #172554;
+  margin-bottom: 25px;
+}
+
+.section p {
+  line-height: 1.8;
+}
+
+/* Skills */
+.skills {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.skills div {
+  background: #2563eb;
+  color: white;
+  padding: 15px 30px;
+  border-radius: 8px;
+}
+
+/* Projects */
+.projects {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.project-card {
+  background: white;
+  padding: 30px;
+  width: 280px;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px #00000015;
+}
+
+.project-card h3 {
+  color: #2563eb;
+  margin-bottom: 15px;
+}
+
+/* Contact */
+#contact a {
+  color: #2563eb;
+}
+
+/* Footer */
+footer {
+  background: #172554;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 650px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .navbar ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .home h1 {
+    font-size: 30px;
+  }
+
+  .projects {
+    flex-direction: column;
+    align-items: center;
+  }
+}
